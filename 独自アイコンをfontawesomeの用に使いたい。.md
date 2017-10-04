@@ -6,7 +6,7 @@
 css ファイル と font ファイルを適切に読み込む。
 
 現在使用しているアイコンの元画像は以下のパスに保存しておく。  
-https://github.com/Lesson-Time/web/blob/master/img/icon/piano.png
+https://github.com/Lesson-Time/web/blob/master/img/icon
 
 詳しくは  
  - [fontelloを使ってfont-awesomeと互換のLINEのアイコンを作成する](http://co.bsnws.net/article/99)
