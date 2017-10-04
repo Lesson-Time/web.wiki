@@ -5,7 +5,7 @@
 [fontello](http://fontello.com/)で、svgからアイコンを生成。好きなアイコンを選択してから、Downloadする。  
 css ファイル と font ファイルを適切に読み込む。
 
-現在使用しているアイコンの元画像は以下のパスに保存しておく。  
+**現在使用しているアイコンの元画像は以下のパスに保存しておく。**  
 https://github.com/Lesson-Time/web/blob/master/img/icon
 
 詳しくは  
